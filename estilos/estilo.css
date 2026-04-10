@@ -1,0 +1,656 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+h1, h2, h3, .titulo-menu, .titulo-principal, .sm-titulo {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    color: #8B4513;
+}
+
+
+h1, .texto-bloque h1 {
+    font-size: 2rem !important;
+}
+
+h2, .titulo-menu {
+    font-size: 1.8rem !important;
+}
+
+/* --- TUS ESTILOS ORIGINALES CONTINÚAN AQUÍ --- */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+.cabecera {
+    background-color: #ABA443 !important;
+    padding: 10px 40px !important;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+.cabecera {
+    background-color: #ABA443 !important;
+    padding: 10px 40px !important;
+}
+
+.logo {
+    width: 200px;
+    height: auto;
+}
+
+.menu-list .nav-link {
+    color: white !important;
+    font-weight: bold;
+    padding: 10px 20px !important;
+    border-radius: 4px;
+}
+
+.menu-list .nav-link:hover {
+    color: #C7E65A !important;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.carrusel {
+    background-image: url('../imagenes/logo.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat; /* EVITA LA DUPLICACIÓN */
+    height: 500px;
+    width: 100%;
+    /* Estas líneas ubican el botón abajo y al centro */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; /* Empuja el contenido hacia abajo */
+    align-items: center;       /* Centra horizontalmente */
+    padding-bottom: 50px;      /* Espacio desde el borde inferior */
+}
+.boton-descarga {
+    background-color: #c0392b; /* Rojo de tu marca */
+    color: white !important;
+    padding: 12px 25px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 50px;
+    border: 2px solid white;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    font-family: 'Poppins', sans-serif;
+}
+@media (max-width: 768px) {
+    /* 1. Achicamos la imagen de fondo para que el texto suba */
+    .carrusel {
+        height: 220px; /* Altura mucho más pequeña para móvil */
+        background-size: contain; /* Para que la imagen no se corte */
+        background-color: #fdfaf3; /* Fondo que combine con el color de tu logo */
+    }
+
+    /* 2. Botón más pequeño y estilizado para móvil */
+    .boton-descarga {
+        padding: 8px 16px !important;
+        font-size: 0.85rem !important;
+        border-width: 1px !important;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.2) !important;
+    }
+
+    /* 3. Reducimos el espacio de la sección principal */
+    .principal {
+        padding: 20px 15px !important;
+    }
+
+    /* 4. Títulos más pequeños para que no ocupen toda la pantalla */
+    h1, .texto-bloque h1 {
+        font-size: 1.5rem !important;
+        margin-bottom: 10px !important;
+    }
+}
+
+/* Ajuste extra para celulares muy pequeños */
+@media (max-width: 480px) {
+    .carrusel {
+        height: 160px;
+    }
+}
+/* --- SECCIÓN PRINCIPAL --- */
+.principal { padding: 60px 20px; }
+
+.texto-bloque h1 {
+    color: #8B4513;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.texto-bloque p {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.imagen-bloque img {
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* --- SECCIÓN MENÚ --- */
+.seccion-menu 
+{ 
+padding: 50px 20px; 
+max-width: 1200px; 
+margin: 0 auto; 
+}
+.titulo-menu { 
+    text-align: center; 
+    color: #8b4513; 
+    margin-bottom: 15px; 
+    font-size: 2.5rem; 
+}
+.galeria-menu { 
+    display: grid; 
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 25px; 
+}
+.tarjeta-plato { 
+    background: #fff; 
+    border-radius: 15px; 
+    overflow: hidden; 
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); 
+    transition: 0.3s; text-align: center; 
+}
+.imagen-contenedor img { 
+    width: 100%; 
+    height: 200px; 
+    object-fit: cover; 
+}
+.precio { 
+    color: #e67e22; 
+    font-weight: bold; 
+    font-size: 1.4rem; 
+}
+.boton-pedir { 
+    background-color: #c0392b; 
+    color: white; 
+    border: none; 
+    padding: 10px 20px; 
+    border-radius: 25px; 
+    cursor: pointer; 
+    width: 100%; 
+}
+
+/* --- RESERVA --- */
+.sm-contenedor-reserva {
+    display: flex; justify-content: center; padding: 20px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../imagenes/fondo-reserva.jpg');
+    background-size: cover; min-height: 80vh;
+}
+.sm-formulario { 
+    background: #fff; 
+    border-radius: 8px; 
+    padding: 30px; 
+    width: 100%; 
+    max-width: 400px; 
+}
+
+/* --- EQUIPO --- */
+.seccion-equipo-menu { 
+    max-width: 800px; 
+    margin: 40px auto; 
+    padding: 20px; 
+    background: #fff; 
+    border-radius: 10px; 
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1); 
+}
+.item-equipo { 
+    display: flex; 
+    align-items: center; 
+    border: 1px solid #eee; 
+    padding: 15px; 
+    border-radius: 8px; 
+    margin-bottom: 20px; 
+}
+.foto-perfil { 
+    width: 100px; 
+    height: 100px; 
+    object-fit: cover; 
+    border-radius: 5px; 
+    margin-right: 20px; 
+}
+
+/* --- FOOTER --- */
+.pie-pagina { 
+    background-color: #1a1a1a; 
+    color: white; 
+    padding: 50px 0 20px; 
+}
+.footer-seccion h3 { 
+    color: #d4a373; 
+    border-bottom: 2px solid #d4a373; 
+    padding-bottom: 10px; 
+    margin-bottom: 20px; 
+}
+.footer-copyright { 
+    border-top: 1px solid #444; 
+    padding-top: 20px; 
+    opacity: 0.7; 
+    font-size: 0.8rem; 
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 991px) {
+    .cabecera { padding: 10px 20px !important; }
+    
+    /* El menú desplegable como bloques */
+    .navbar-collapse {
+        background-color: #ABA443;
+        padding: 20px;
+        border-radius: 0 0 10px 10px;
+    }
+    .menu-list .nav-item { 
+        border-bottom: 1px solid rgba(255,255,255,0.1); 
+        width: 100%; 
+        text-align: center; }
+    .menu-list .nav-link { 
+        padding: 15px !important; 
+    }
+
+    .carrusel { 
+        height: 250px; 
+        background-size: contain; /* Ajusta la imagen */
+        background-position: top center;
+        background-color: #fff; /* Fondo blanco para que no se vea repetido */
+    }
+
+    .galeria-menu { 
+        grid-template-columns: repeat(2, 1fr); 
+    }
+    .item-equipo { 
+        flex-direction: column; 
+        text-align: center; 
+    }
+    .foto-perfil { 
+        margin-right: 0; 
+        margin-bottom: 10px; 
+    }
+}
+
+@media (max-width: 576px) {
+    .galeria-menu { grid-template-columns: 1fr; }
+    .carrusel { height: 180px; }
+}
+/* --- ESTILOS EQUIPO ADAPTADOS --- */
+.seccion-equipo-menu {
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+.titulo-principal {
+    text-align: center;
+    border-bottom: 2px solid #8B4513;
+    padding-bottom: 10px;
+    color: #333;
+    text-transform: uppercase;
+}
+
+.lista-integrantes {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.item-equipo {
+    display: flex;
+    align-items: center;
+    background: white;
+    border: 1px solid #eee;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.item-equipo:hover {
+    transform: scale(1.01);
+    border-color: #ABA443;
+}
+
+.foto-perfil {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%; /* Foto redonda para estilo moderno */
+    object-fit: cover;
+    margin-right: 20px;
+    border: 2px solid #ABA443;
+}
+
+.info-equipo { flex: 1; }
+
+.encabezado-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.encabezado-item h3 { 
+    margin: 0; 
+    font-size: 1.2rem; 
+    color: #333; 
+}
+
+.cargo-tag {
+    background-color: #8B4513;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+/* --- RESPONSIVE PARA EQUIPO --- */
+@media (max-width: 768px) {
+    .item-equipo {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .foto-perfil {
+        margin-right: 0;
+        margin-bottom: 15px;
+        width: 100px;
+        height: 100px;
+    }
+
+    .encabezado-item {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+/* --- MEJORAS FORMULARIO RESERVA --- */
+.sm-contenedor-reserva {
+    min-height: 80vh;
+    /* Mantiene el fondo pero asegura que no se repita */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../imagenes/fondo-reserva.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: scroll; /* Cambiado de fixed para mejor compatibilidad móvil */
+}
+
+.sm-formulario {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 500px; /* Ancho máximo en PC */
+}
+
+.sm-grupo-doble {
+    display: flex;
+    gap: 15px;
+}
+
+/* --- AJUSTES RESPONSIVE PARA RESERVA --- */
+@media (max-width: 768px) {
+    .sm-contenedor-reserva {
+        padding: 40px 10px;
+    }
+
+    .sm-formulario {
+        padding: 20px;
+    }
+
+    /* En celulares, fecha y hora se ponen uno debajo del otro */
+    .sm-grupo-doble {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .sm-titulo {
+        font-size: 1.4rem;
+        margin-bottom: 15px;
+    }
+
+    /* Ajuste del menú desplegable (estilo bloques) */
+    .navbar-collapse {
+        background-color: #ABA443;
+        padding: 15px;
+        border-radius: 0 0 10px 10px;
+        margin-top: 10px;
+    }
+
+    .menu-list .nav-link {
+        padding: 12px !important;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+}
+/* --- ESTILOS GENERALES DEL FORMULARIO --- */
+.sm-formulario {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.sm-titulo {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+.sm-grupo {
+    margin-bottom: 15px;
+}
+
+.sm-label {
+    display: block;
+    margin-bottom: 5px;
+    color: #555;
+    font-weight: bold;
+}
+
+/* --- ESTILOS DE LOS CAMPOS DE ENTRADA --- */
+.sm-input,
+.sm-textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; /* Asegura que el padding no afecte el ancho */
+    font-size: 1rem;
+}
+
+.sm-input:focus,
+.sm-textarea:focus {
+    outline: none;
+    border-color: #ABA443;
+    box-shadow: 0 0 5px rgba(171, 164, 67, 0.5);
+}
+
+.sm-textarea {
+    resize: vertical; /* Permite redimensionar verticalmente */
+}
+
+/* --- ESTILOS DEL BOTÓN --- */
+.sm-boton {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: #ABA443;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.sm-boton:hover {
+    background-color: #8B4513;
+}
+
+/* --- AJUSTES RESPONSIVE (MÓVIL) --- */
+@media (max-width: 768px) {
+    .sm-formulario {
+        padding: 20px;
+    }
+
+    .sm-titulo {
+        font-size: 1.3rem;
+    }
+
+    .sm-grupo-doble {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+/* --- ESTILOS DE LA GALERÍA DE MENÚ --- */
+.titulo-menu {
+    text-align: center;
+    color: #8B4513;
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.galeria-menu {
+    display: grid;
+    /* 4 columnas en PC por defecto */
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 20px 0;
+}
+
+.tarjeta-plato {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.tarjeta-plato:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.imagen-contenedor img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* Recorta la imagen para que todas midan lo mismo */
+    border-bottom: 3px solid #ABA443;
+}
+
+.info-plato {
+    padding: 20px;
+    text-align: center;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.info-plato h3 {
+    font-size: 1.25rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.precio {
+    color: #e67e22;
+    font-weight: bold;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.boton-pedir {
+    background-color: #c0392b;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.boton-pedir:hover {
+    background-color: #a93226;
+    letter-spacing: 1px;
+}
+
+/* --- RESPONSIVE PARA EL MENÚ --- */
+
+/* Tablets (2 columnas) */
+@media (max-width: 991px) {
+    .galeria-menu {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+
+/* Celulares (1 columna) */
+@media (max-width: 576px) {
+    .galeria-menu {
+        grid-template-columns: 1fr;
+        padding: 10px;
+    }
+    
+    .titulo-menu {
+        font-size: 1.8rem;
+    }
+}
+/* --- ESTILOS PARA EL SUBMENÚ (DROPDOWN) --- */
+
+/* Estilo de la caja del submenú */
+.custom-dropdown {
+    background-color: #ABA443; /* Mismo verde de la cabecera */
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+    margin-top: 10px !important;
+}
+
+/* Estilo de cada link dentro del submenú */
+.custom-dropdown .dropdown-item {
+    color: white !important;
+    font-weight: bold;
+    padding: 10px 20px;
+    transition: 0.3s;
+}
+
+/* Efecto Hover en el submenú */
+.custom-dropdown .dropdown-item:hover {
+    background-color: #8B4513; /* Marrón tierra al pasar el mouse */
+    color: #C7E65A !important; /* Verde claro en el texto */
+}
+
+/* Línea divisoria interna */
+.dropdown-divider {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Ajuste para que la flechita del dropdown sea blanca */
+.dropdown-toggle::after {
+    vertical-align: middle;
+    margin-left: 5px;
+}
+
+/* --- AJUSTE RESPONSIVE PARA MÓVIL --- */
+@media (max-width: 991px) {
+    .custom-dropdown {
+        background-color: rgba(0, 0, 0, 0.1); /* Fondo sutil en móvil */
+        box-shadow: none;
+        text-align: center;
+    }
+    .custom-dropdown .dropdown-item {
+        padding: 15px;
+        border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+}
+
